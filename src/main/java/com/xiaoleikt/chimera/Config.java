@@ -34,6 +34,10 @@ public class Config {
             .comment("A list of items to log on common setup.")
             .defineListAllowEmpty("items", List.of("minecraft:iron_ingot"), () -> "", Config::validateItemName);
 
+    /** 是否在 HUD 显示本模组施加的所有状态效果图标 */
+    public static final ModConfigSpec.BooleanValue SHOW_ALL_EFFECTS = BUILDER
+            .comment("Show icons for all Chimera mob effects on the HUD (default: false)")
+            .define("showAllEffects", false);
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private static boolean validateItemName(final Object obj) {

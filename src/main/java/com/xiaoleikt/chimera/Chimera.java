@@ -912,8 +912,8 @@ public class Chimera {
         player.getPersistentData().putInt("famous_blade_cooldown_duration", actualCooldown);
 
         // 添加抗性提升 + 移速效果
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 4, false, false));
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 2, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 4, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
+        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 2, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // === 1. 生成蓝白色粒子效果（替换原来的图腾动画） ===
         if (player.level() instanceof ServerLevel serverLevel) {
@@ -950,7 +950,7 @@ public class Chimera {
         int knifeCount = countCharmItems(player, Moditems.Hunting_Knife.get());
         if (knifeCount > 0) {
             if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-                target.addEffect(new MobEffectInstance(ModEffects.HUNTING, 40, 0, false, false));
+                target.addEffect(new MobEffectInstance(ModEffects.HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
         }
 
@@ -958,7 +958,7 @@ public class Chimera {
         int runeCount = countCharmItems(player, Moditems.Rune_Sword.get());
         if (runeCount > 0) {
             if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-                target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, false));
+                target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
         }
 
@@ -966,7 +966,7 @@ public class Chimera {
         int greedCount = countCharmItems(player, Moditems.Greeds_Bite.get());
         if (greedCount > 0) {
             if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-                target.addEffect(new MobEffectInstance(ModEffects.GREED_HUNTING, 40, 0, false, false));
+                target.addEffect(new MobEffectInstance(ModEffects.GREED_HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
         }
 
@@ -974,7 +974,7 @@ public class Chimera {
         int giantCount = countCharmItems(player, Moditems.Giants_Grip.get());
         if (giantCount > 0) {
             if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-                target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, false));
+                target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
         }
     }
@@ -1328,7 +1328,7 @@ public class Chimera {
         if (count == 0) return;
 
         if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-            target.addEffect(new MobEffectInstance(ModEffects.GUERRILLA_HUNTING, 40, 0, false, false));
+            target.addEffect(new MobEffectInstance(ModEffects.GUERRILLA_HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -1387,7 +1387,7 @@ public class Chimera {
         if (count == 0) return;
 
         if (event.getEntity() instanceof net.minecraft.world.entity.LivingEntity target) {
-            target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, false));
+            target.addEffect(new MobEffectInstance(ModEffects.CHASING_HUNTING, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -1440,7 +1440,7 @@ public class Chimera {
             }
 
             // 速度 II 持续 10 秒 = 200 tick
-            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 1, false, false), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -1466,9 +1466,9 @@ public class Chimera {
             }
 
             // 速度 IV 持续 10 秒（amplifier = 3）
-            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, false), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             // 抗性提升 I 持续 10 秒（amplifier = 0）
-            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -1570,7 +1570,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 被动-寒霜：20% 减速持续 3 秒（用缓慢 I 近似）
-        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, false));
+        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 被动-冻伤：额外 45% 攻击力伤害，3 秒冷却
         if (!player.getCooldowns().isOnCooldown(Moditems.Deepfrost_Siege.get())) {
@@ -1646,7 +1646,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 施加"重伤"效果，持续 3 秒
-        target.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onPureSkyHit(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
@@ -1669,10 +1669,10 @@ public class Chimera {
         player.getPersistentData().putLong("pure_sky_passive_cooldown", currentTime);
 
         // 施加缓慢 I 持续 3 秒
-        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, false));
+        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 施加"残废"标记，持续 3 秒
-        target.addEffect(new MobEffectInstance(ModEffects.MALFUNCTION, 60, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.MALFUNCTION, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onMalfunctionAttack(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent event) {
@@ -1725,7 +1725,7 @@ public class Chimera {
         if (amplifier < 0) amplifier = 0;
 
         // 4. 挂吸收效果，持续 30 秒
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 600, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 600, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 5. 冷却 30 秒（吃冷却缩减）
         float reduction = getCooldownReduction(player);
@@ -2086,9 +2086,9 @@ public class Chimera {
         player.getPersistentData().putInt("master_sword_strength_level", strengthLevel);
 
         // 速度 II 持续 3 秒（amplifier = 1）
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         // 力量 N 持续 3 秒（amplifier = N - 1）
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, strengthLevel - 1, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, strengthLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onSparkforgedDaggerHit(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent event) {
@@ -2431,7 +2431,7 @@ public class Chimera {
         float absorptionAmount = 50.0f + player.getMaxHealth() * 0.075f;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 80, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 80, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 3. 移速 +30%，持续 4 秒
         var speedAttr = player.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED);
@@ -2573,7 +2573,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 施加"重伤"效果，持续 3 秒（60 tick）
-        target.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onHolyGrailTick(PlayerTickEvent.Post event) {
@@ -2693,7 +2693,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 施加"折磨"效果，持续 4 秒（80 tick），每秒触发一次
-        target.addEffect(new MobEffectInstance(ModEffects.AGONY, 80, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.AGONY, 80, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onStaveOfSorceryHit(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
@@ -2724,9 +2724,9 @@ public class Chimera {
         player.getPersistentData().putInt("stave_of_sorcery_strength_level", strengthLevel);
 
         // 速度 II 持续 3 秒
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         // 力量 N 持续 3 秒（amplifier = N - 1）
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, strengthLevel - 1, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, strengthLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onProphecyOfTimeTick(PlayerTickEvent.Post event) {
@@ -2855,7 +2855,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 被动-凝冰：缓慢 I，持续 2 秒（40 tick）
-        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0, false, false));
+        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 被动-冻伤：额外 15 点伤害（过护甲），3 秒冷却
         if (!player.getCooldowns().isOnCooldown(Moditems.Frost_Staff.get())) {
@@ -2938,7 +2938,7 @@ public class Chimera {
         float absorptionAmount = player.getHealth() * 0.10f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onDragonsRageHit(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent event) {
@@ -3004,7 +3004,7 @@ public class Chimera {
             hurtThroughArmor(entity, damage, player);
 
             // 施加"重伤"效果，持续 3 秒（60 tick）
-            entity.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, false));
+            entity.addEffect(new MobEffectInstance(ModEffects.GRIEVOUS_WOUNDS, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -3091,7 +3091,7 @@ public class Chimera {
         if (amount <= 0) return;
         int amplifier = (int) Math.ceil(amount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        target.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 60, amplifier, false, false));
+        target.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 60, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onOminousPremonitionHit(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
@@ -3109,7 +3109,7 @@ public class Chimera {
         if (attacker == player) return;
 
         // 施加缓慢 I，持续 3 秒（60 tick）
-        attacker.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, false));
+        attacker.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 降低攻击者 40% 攻击速度（固定修饰符 ID，不叠加）
         var atkSpeedAttr = attacker.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.ATTACK_SPEED);
@@ -3195,7 +3195,7 @@ public class Chimera {
             if (amplifier < 0) amplifier = 0;
 
             // 持续 15 秒（300 tick），和冷却一致，防止拖时间叠加
-            player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 300, amplifier, false, false));
+            player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 300, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -3278,7 +3278,7 @@ public class Chimera {
             }
 
             // 施加减速（缓慢 II = amplifier 1），持续 2 秒
-            entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1, false, false));
+            entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
             // 记录结束时间到实体的 persistentData
             long currentTime = entity.level().getGameTime();
@@ -3334,7 +3334,7 @@ public class Chimera {
         player.getPersistentData().putLong("sage_sanctuary_end", currentTime + 40);
 
         // 抗性提升 V（amplifier 4），持续 2 秒
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 4, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 4, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 移速归零（无法移动）
         var speedAttr = player.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED);
@@ -3617,7 +3617,7 @@ public class Chimera {
             hurtThroughArmor(entity, 28.0F * count, player);
 
             // 施加缓慢 II（amplifier 1），持续 1 秒（20 tick）
-            entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20, 1, false, false));
+            entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20, 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -3748,8 +3748,8 @@ public class Chimera {
                 restoreFood(p, 7);
             }
 
-            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, false), player);
-            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -3774,8 +3774,8 @@ public class Chimera {
                 restoreFood(p, 7);
             }
 
-            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, false), player);
-            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 3, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
+            ally.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -3827,7 +3827,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.40f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 80, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 80, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -3848,7 +3848,7 @@ public class Chimera {
         int amplifier = highHp ? 1 : 0;
 
         // 持续 40 tick（2 秒）→ 每 20 tick 刷新一次，中间不断档
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 攻击命中 → 每个 Kraken's Wrath 堆栈 +1 层（上限 15） */
@@ -4002,7 +4002,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.30f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -4126,7 +4126,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.20f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -4289,7 +4289,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.80f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 120, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 120, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -4310,7 +4310,7 @@ public class Chimera {
         int amplifier = highHp ? 1 : 0;
 
         // 持续 40 tick（2 秒）→ 每 20 tick 刷新一次，中间不断档
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 辉耀海怪之怒：攻击命中 → 每个饰品 +1 层（上限 15） */
@@ -4464,7 +4464,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.50f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -4495,7 +4495,7 @@ public class Chimera {
         float absorptionAmount = maxHealth * 0.50f * count;
         int amplifier = (int) Math.ceil(absorptionAmount / 4.0) - 1;
         if (amplifier < 0) amplifier = 0;
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, false));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, amplifier, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 冷却 60 秒（吃冷却缩减），原版冷却自带遮罩
         float reduction = getCooldownReduction(player);
@@ -4687,7 +4687,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 1. 先立刻挂上 15 秒（300 tick）失重效果
-        target.addEffect(new MobEffectInstance(ModEffects.WEIGHTLESS, 300, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.WEIGHTLESS, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 2. 再判断目标是否处于“降速”状态（原版缓慢 或 失重）
         if (target.hasEffect(MobEffects.MOVEMENT_SLOWDOWN) || target.hasEffect(ModEffects.WEIGHTLESS)) {
@@ -4720,7 +4720,7 @@ public class Chimera {
         event.setAmount(event.getAmount() + bonusDamage);
 
         // 2. 施加感电（Shock）效果，持续 10 秒（200 tick），1级（amplifier 0）
-        target.addEffect(new MobEffectInstance(ModEffects.SHOCK, 200, 0, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.SHOCK, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onAwaitingSystemResponseHit(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
@@ -4743,7 +4743,7 @@ public class Chimera {
         };
 
         // 施加持续 15 秒（300 tick）的缺陷
-        target.addEffect(new MobEffectInstance(randomBug, 300, 0, false, false));
+        target.addEffect(new MobEffectInstance(randomBug, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onLeadingTheWayHit(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
@@ -4798,7 +4798,7 @@ public class Chimera {
 
         // 施加 15 秒（300 tick）的增幅效果
         // 注意这里使用的是 DeferredHolder，不用 .get()
-        player.addEffect(new MobEffectInstance(ModEffects.AMPLIFICATION, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.AMPLIFICATION, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     private void onUnyieldingWillRevive(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent event) {
@@ -4923,7 +4923,7 @@ public class Chimera {
                 pig.setCustomNameVisible(true);
                 pig.setInvulnerable(true);
                 pig.moveTo(player.getX(), player.getY(), player.getZ(), player.getYRot(), 0.0F);
-                pig.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, -1, 3, false, false));
+                pig.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, -1, 3, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
                 pig.getPersistentData().putBoolean("is_trotter_market_pig", true);
                 pig.getPersistentData().putUUID("trotter_market_owner", player.getUUID());
@@ -4966,7 +4966,7 @@ public class Chimera {
             }
 
             if (!pig.hasEffect(MobEffects.MOVEMENT_SPEED) || pig.getEffect(MobEffects.MOVEMENT_SPEED).getDuration() < 20) {
-                pig.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, -1, 3, false, false));
+                pig.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, -1, 3, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
 
             // 冲锋攻击逻辑
@@ -5095,7 +5095,7 @@ public class Chimera {
         player.getCooldowns().addCooldown(Moditems.Cycle_Of_Life.get(), actualCooldown);
 
         // 获得 10 秒白花之刻
-        player.addEffect(new MobEffectInstance(ModEffects.ABYSS_FLOWER, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.ABYSS_FLOWER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         if (player.level() instanceof ServerLevel serverLevel) {
             // 绿色和白色粒子
@@ -5153,7 +5153,7 @@ public class Chimera {
             strikeLightning(target, player, 10, count);
         } else {
             // 继续叠层，持续 10 秒（200 tick）
-            target.addEffect(new MobEffectInstance(ModEffects.LIGHTNING_LORD, 200, newLevel - 1, false, false));
+            target.addEffect(new MobEffectInstance(ModEffects.LIGHTNING_LORD, 200, newLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             // 记录施法者/件数/层数/预计到期时刻（用来区分"饰品叠出来的"和"指令给的"）
             target.getPersistentData().putUUID("prana_owner", player.getUUID());
             target.getPersistentData().putInt("prana_count", count);
@@ -5469,7 +5469,7 @@ public class Chimera {
                 allies.add(player);
             }
             for (var ally : allies) {
-                ally.addEffect(new MobEffectInstance(ModEffects.MISFORTUNE_AVOIDANCE, 40, 0, false, false), player);
+                ally.addEffect(new MobEffectInstance(ModEffects.MISFORTUNE_AVOIDANCE, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             }
         }
     }
@@ -5486,7 +5486,7 @@ public class Chimera {
         if (count == 0) return;
 
         // 1. 攻击后获得 5 秒（100 tick）智剑连心
-        player.addEffect(new MobEffectInstance(ModEffects.SOULSTEEL_SYNC, 100, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.SOULSTEEL_SYNC, 100, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 2. 60% 概率额外造成 50% 攻击力伤害
         //    注意：LivingIncomingDamageEvent 发生在护甲计算之前，
@@ -5499,7 +5499,7 @@ public class Chimera {
 
         // 3. 65% 概率冻结目标 5 秒（100 tick）
         if (player.getRandom().nextFloat() < 0.65f) {
-            target.addEffect(new MobEffectInstance(ModEffects.FREEZE, 100, 0, false, false));
+            target.addEffect(new MobEffectInstance(ModEffects.FREEZE, 100, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -5547,7 +5547,7 @@ public class Chimera {
             // getAllies 用的是方框，这里补一次"半径 5 格的圆"过滤
             if (ally != player && ally.distanceToSqr(player) > 25.0) continue;
             // 第二个参数 = 施加者，用于让【生息】按佩戴者的生命上限回血
-            ally.addEffect(new MobEffectInstance(ModEffects.INVIGORATION, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.INVIGORATION, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -5665,7 +5665,7 @@ public class Chimera {
         // ===== 2. 满 2 层且不在转魄中 → 消耗 2 层，获得 10 秒【转魄】=====
         if (!inState && stacks >= 2) {
             bumpCrescentStacks(player, -2);
-            player.addEffect(new MobEffectInstance(ModEffects.SPECTRAL_TRANSMIGRATION, 200, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.SPECTRAL_TRANSMIGRATION, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             return;   // 进入的这一刀不追加 AoE / 抽血
         }
 
@@ -5779,7 +5779,7 @@ public class Chimera {
         int currentLevel = existing == null ? 0 : existing.getAmplifier() + 1;
         int newLevel = Math.min(currentLevel + 1, 6);
 
-        player.addEffect(new MobEffectInstance(ModEffects.RIGHTEOUS_HEART, 200, newLevel - 1, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.RIGHTEOUS_HEART, 200, newLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 禳命：佩戴者与 5 格内队友攻击时回复生命；佩戴者与队友血量低于 50% 时额外治疗 */
@@ -5852,7 +5852,7 @@ public class Chimera {
 
         if (countCharmItems(player, Moditems.Possession.get()) == 0) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.DIVINE_PROVISION, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.DIVINE_PROVISION, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 烬煨：受到的伤害提高 15% + 每级额外 5% */
@@ -5884,7 +5884,7 @@ public class Chimera {
         int currentLevel = existing == null ? 0 : existing.getAmplifier() + 1;
         int newLevel = Math.min(currentLevel + 1, 5);
 
-        target.addEffect(new MobEffectInstance(ModEffects.ASHEN_ROAST, 200, newLevel - 1, false, false));
+        target.addEffect(new MobEffectInstance(ModEffects.ASHEN_ROAST, 200, newLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 记录施加者，给每秒结算用
         target.getPersistentData().putUUID("quartet_owner", player.getUUID());
@@ -5941,7 +5941,7 @@ public class Chimera {
 
         if (countCharmItems(player, Moditems.Thunderhunt.get()) == 0) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.THUNDERHUNT_DAMAGE, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.THUNDERHUNT_DAMAGE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 雷狩（饰品）：5 格内队友攻击时，额外造成佩戴者 110% 攻击力的伤害（并入本次伤害，走护甲） */
@@ -6298,14 +6298,14 @@ public class Chimera {
         if (countCharmItems(player, Moditems.Shot_Loaded_Right.get()) == 0) return;
 
         grantFortifiedWager(player, 300);
-        player.addEffect(new MobEffectInstance(ModEffects.FORTIFIED_WAGER, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.FORTIFIED_WAGER, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
 
             grantFortifiedWager(ally, 300);
-            ally.addEffect(new MobEffectInstance(ModEffects.FORTIFIED_WAGER, 300, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.FORTIFIED_WAGER, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -6416,7 +6416,7 @@ public class Chimera {
         int shieldAmp = Math.max(0, (int) Math.ceil(amount / 4.0f) - 1);
 
         entity.addEffect(new MobEffectInstance(
-                net.minecraft.world.effect.MobEffects.ABSORPTION, ticks, shieldAmp, false, false));
+                net.minecraft.world.effect.MobEffects.ABSORPTION, ticks, shieldAmp, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 修正成精确数值；已有更高护盾则保留
         entity.setAbsorptionAmount(Math.max(entity.getAbsorptionAmount(), amount));
@@ -6520,7 +6520,7 @@ public class Chimera {
                 int curLevel = cur == null ? 0 : cur.getAmplifier() + 1;
                 int newLevel = Math.min(curLevel + points, 3);
 
-                target.addEffect(new MobEffectInstance(ModEffects.FIGMENT, 200, newLevel - 1, false, false));
+                target.addEffect(new MobEffectInstance(ModEffects.FIGMENT, 200, newLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
         }
     }
@@ -6607,7 +6607,7 @@ public class Chimera {
 
         // 必须带施加者，否则【奥迹】不会掉血（和风化同款要求）
         target.addEffect(new MobEffectInstance(
-                ModEffects.ARCANA, newDuration, newLevel - 1, false, false), player);
+                ModEffects.ARCANA, newDuration, newLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
     }
 
     /** 集真赤：每级使造成的伤害提高 20% */
@@ -6729,7 +6729,7 @@ public class Chimera {
             if (knotStacks > 0) {
                 bumpItemInt(player, item, knotComp, -knotStacks, 3);  // 清空集真赤
                 player.addEffect(new MobEffectInstance(
-                        ModEffects.CRIMSON_KNOT, 400, knotStacks - 1, false, false));
+                        ModEffects.CRIMSON_KNOT, 400, knotStacks - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
 
             // 4 次强化攻击（直接设为 4）
@@ -6829,7 +6829,7 @@ public class Chimera {
         player.heal(player.getMaxHealth() * 0.25f);
 
         // 2. 目标获得 10 秒【灼烧】
-        target.addEffect(new MobEffectInstance(ModEffects.BURN, 200, 0, false, false), player);
+        target.addEffect(new MobEffectInstance(ModEffects.BURN, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 3. 对目标 200% 攻击力（无视 50% 护甲）
         hurtThroughArmorWithPen(target, attack * 2.0f, 0.50f, player);
@@ -6876,7 +6876,7 @@ public class Chimera {
 
         // 1. 饥饿 >= 70%（14 点）→ 进入完全燃烧；否则移除
         if (hunger >= 14) {
-            player.addEffect(new MobEffectInstance(ModEffects.COMPLETE_COMBUSTION, 40, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.COMPLETE_COMBUSTION, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         } else if (player.hasEffect(ModEffects.COMPLETE_COMBUSTION)) {
             player.removeEffect(ModEffects.COMPLETE_COMBUSTION);
         }
@@ -6950,7 +6950,7 @@ public class Chimera {
         living.getPersistentData().putUUID("fang_owner", player.getUUID());
 
         // 收债人标记（移速 +30%）
-        living.addEffect(new MobEffectInstance(ModEffects.DEBT_COLLECTOR, 400, 0, false, false), player);
+        living.addEffect(new MobEffectInstance(ModEffects.DEBT_COLLECTOR, 400, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 指定成功：紫色粒子 + 叮
         serverLevel.sendParticles(
@@ -7010,7 +7010,7 @@ public class Chimera {
             return;
         }
 
-        living.addEffect(new MobEffectInstance(ModEffects.DEBT_COLLECTOR, 40, 0, false, false), player);
+        living.addEffect(new MobEffectInstance(ModEffects.DEBT_COLLECTOR, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
     }
 
     /** 剔烁之牙：充能 / 收债人附伤扣血 / 满充能发动追加攻击 + 当品 */
@@ -7138,7 +7138,7 @@ public class Chimera {
 
         // 2. 给当前目标挂上（30 秒，命中即刷新）
         boolean had = target.hasEffect(ModEffects.STANDOFF);
-        target.addEffect(new MobEffectInstance(ModEffects.STANDOFF, 200, 0, false, false), player);
+        target.addEffect(new MobEffectInstance(ModEffects.STANDOFF, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         data.putUUID("standoff_current", target.getUUID());
 
         // 3. 目标已经死了 → 直接算击杀
@@ -7501,7 +7501,7 @@ public class Chimera {
             if (target instanceof net.minecraft.world.entity.OwnableEntity ownable
                     && ownable.getOwner() != null) continue;
 
-            target.addEffect(new MobEffectInstance(ModEffects.CLOUDFLAME_LUSTER, 300, 0, false, false), player);
+            target.addEffect(new MobEffectInstance(ModEffects.CLOUDFLAME_LUSTER, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -7513,13 +7513,13 @@ public class Chimera {
         if (countCharmItems(player, Moditems.The_Sorrowing_Body.get()) == 0) return;
 
         // 自己
-        player.addEffect(new MobEffectInstance(ModEffects.SORROWING_BODY, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.SORROWING_BODY, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 5 格内队友（玩家 + 自己驯服的生物）
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
-            ally.addEffect(new MobEffectInstance(ModEffects.SORROWING_BODY, 300, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.SORROWING_BODY, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -7546,7 +7546,7 @@ public class Chimera {
         target.addEffect(new MobEffectInstance(
                 ModEffects.INTERPRETATION,
                 MobEffectInstance.INFINITE_DURATION,
-                nextLevel - 1, false, false), player);
+                nextLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
     }
 
     /** 【解读】：佩戴者对持有者的伤害每级 +8% */
@@ -7595,7 +7595,7 @@ public class Chimera {
             }
         }
         target.addEffect(new MobEffectInstance(
-                ModEffects.SEAMED_STITCH, MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                ModEffects.SEAMED_STITCH, MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         data.putUUID("stitch_current", target.getUUID());
 
         // 2. 忆灵不存在 → 召唤
@@ -7603,7 +7603,7 @@ public class Chimera {
             float maxHp = player.getMaxHealth() * 0.66f + 72.0f;
             setSpiritFloat(player, maxComp, maxHp);
             setSpiritFloat(player, hpComp, maxHp);
-            player.addEffect(new MobEffectInstance(ModEffects.SPIRIT_LINK, 40, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.SPIRIT_LINK, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
 
         if (target.isDeadOrDying()) return;
@@ -7759,7 +7759,7 @@ public class Chimera {
         mirrorSpirit(player);
 
         if (hasSpirit(player)) {
-            player.addEffect(new MobEffectInstance(ModEffects.SPIRIT_LINK, 40, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.SPIRIT_LINK, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         } else if (player.hasEffect(ModEffects.SPIRIT_LINK)) {
             player.removeEffect(ModEffects.SPIRIT_LINK);
         }
@@ -7899,7 +7899,7 @@ public class Chimera {
             if (charges >= 100) {
                 bumpItemInt(player, item, chargeComp, -100, 200);
                 player.addEffect(new MobEffectInstance(
-                        ModEffects.VENDETTA, MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                        ModEffects.VENDETTA, MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
                 player.heal(player.getMaxHealth() * 0.25f);
             }
             return;
@@ -8115,7 +8115,7 @@ public class Chimera {
         int curLevel = weakness == null ? 0 : weakness.getAmplifier() + 1;
         int nextLevel = Math.min(curLevel + 1, 5);
 
-        target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, nextLevel - 1, false, false), attacker);
+        target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, nextLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), attacker);
 
         // 2. 受到佩戴者 100% 攻击力的伤害（过护甲）
         float damage = (float) attacker.getAttributeValue(
@@ -8142,14 +8142,14 @@ public class Chimera {
         int curLevel = weakness == null ? 0 : weakness.getAmplifier() + 1;
         int nextLevel = Math.min(curLevel + 1, 5);
 
-        target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, nextLevel - 1, false, false), player);
+        target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, nextLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 2. 满 5 级 → 【质性揭露】（无限时间）
         if (nextLevel >= 5 && !target.hasEffect(ModEffects.BARED_QUALITY)) {
             target.addEffect(new MobEffectInstance(
                     ModEffects.BARED_QUALITY,
                     MobEffectInstance.INFINITE_DURATION,
-                    0, false, false), player);
+                    0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -8194,7 +8194,7 @@ public class Chimera {
 
         // 同目标：只刷新
         if (current == target || current == null) {
-            target.addEffect(new MobEffectInstance(ModEffects.REGULAR_CUSTOMER, 600, 0, false, false), player);
+            target.addEffect(new MobEffectInstance(ModEffects.REGULAR_CUSTOMER, 600, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             data.putUUID("hospitable_target", target.getUUID());
             return;
         }
@@ -8202,7 +8202,7 @@ public class Chimera {
         // 不同目标：只有"上限更高"才转移
         if (target.getMaxHealth() > current.getMaxHealth()) {
             current.removeEffect(ModEffects.REGULAR_CUSTOMER);
-            target.addEffect(new MobEffectInstance(ModEffects.REGULAR_CUSTOMER, 600, 0, false, false), player);
+            target.addEffect(new MobEffectInstance(ModEffects.REGULAR_CUSTOMER, 600, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             data.putUUID("hospitable_target", target.getUUID());
         }
     }
@@ -8375,7 +8375,7 @@ public class Chimera {
             int curLevel = cur == null ? 0 : cur.getAmplifier() + 1;
             int nextLevel = Math.min(curLevel + 1, 3);
             owner.addEffect(new MobEffectInstance(
-                    ModEffects.CASTORICE_DAMAGE_BOOST, 300, nextLevel - 1, false, false));
+                    ModEffects.CASTORICE_DAMAGE_BOOST, 300, nextLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -8421,7 +8421,7 @@ public class Chimera {
 
         if (hasDragon(player)) {
             player.addEffect(new MobEffectInstance(
-                    ModEffects.LOST_NETHERLAND, 40, 0, false, false));
+                    ModEffects.LOST_NETHERLAND, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -8490,14 +8490,14 @@ public class Chimera {
 
         // 遗世冥域
         player.addEffect(new MobEffectInstance(
-                ModEffects.LOST_NETHERLAND, MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                ModEffects.LOST_NETHERLAND, MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 怒啸：自己 + 5 格内队友
-        player.addEffect(new MobEffectInstance(ModEffects.ROAR_RUMBLES_REALM, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.ROAR_RUMBLES_REALM, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
-            ally.addEffect(new MobEffectInstance(ModEffects.ROAR_RUMBLES_REALM, 300, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.ROAR_RUMBLES_REALM, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -8629,7 +8629,7 @@ public class Chimera {
         int nextLevel = Math.min(curLevel + 1, 3);
 
         owner.addEffect(new MobEffectInstance(
-                ModEffects.LITTLE_ICA_ENHANCEMENT, 200, nextLevel - 1, false, false));
+                ModEffects.LITTLE_ICA_ENHANCEMENT, 200, nextLevel - 1, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** C + 右键：召唤 / 刷新小伊卡（20 秒冷却） */
@@ -8673,7 +8673,7 @@ public class Chimera {
         }
 
         // 雨过天晴
-        player.addEffect(new MobEffectInstance(ModEffects.AFTER_RAIN, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.AFTER_RAIN, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 20 秒冷却
         data.putLong("ica_cooldown", now + 400);
@@ -8941,7 +8941,7 @@ public class Chimera {
                 targetData.putInt("siren_cycle", offset + 1);
             }
 
-            target.addEffect(new MobEffectInstance(ModEffects.SIREN_SONG, 200, 0, false, false), owner);
+            target.addEffect(new MobEffectInstance(ModEffects.SIREN_SONG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), owner);
             break;
         }
     }
@@ -8973,7 +8973,7 @@ public class Chimera {
         data.putUUID("imperator_target", target.getUUID());
 
         target.addEffect(new MobEffectInstance(ModEffects.MILITARY_MERIT,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 玻璃破碎音效 + 金黄色粒子
         level.playSound(null, target.getX(), target.getY(), target.getZ(),
@@ -9018,11 +9018,11 @@ public class Chimera {
         // 充能 >= 6 且仍是军功 → 升为爵位 + 解除 debuff
         if (charges >= 6 && !target.hasEffect(ModEffects.PEERAGE)) {
             target.addEffect(new MobEffectInstance(ModEffects.PEERAGE,
-                    MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                    MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
             // 爵位视为同时持有军功
             target.addEffect(new MobEffectInstance(ModEffects.MILITARY_MERIT,
-                    MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                    MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
             for (var inst : new java.util.ArrayList<>(target.getActiveEffects())) {
                 if (inst.getEffect().value().getCategory()
@@ -9318,7 +9318,7 @@ public class Chimera {
         if (event.getNewDamage() <= 0.0f) return;
         if (countCharmItems(player, Moditems.With_Me_This_Night.get()) == 0) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_CRIT_DMG, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_CRIT_DMG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         addEssence(player, 2);
     }
 
@@ -9382,11 +9382,11 @@ public class Chimera {
         }
 
         // 团队暴伤强化
-        player.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_TEAM_CRIT_DMG, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_TEAM_CRIT_DMG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
-            ally.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_TEAM_CRIT_DMG, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.EVERNIGHT_TEAM_CRIT_DMG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
 
         // 忆质
@@ -9418,7 +9418,7 @@ public class Chimera {
                 cx, cy + 1.0, cz, 150, 5.0, 2.0, 5.0, 0.05);
 
         // 至暗之谜
-        player.addEffect(new MobEffectInstance(ModEffects.DARKEST_RIDDLE, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.DARKEST_RIDDLE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 长夜在场 → 佩戴者伤害 +50%（至暗之谜再 +60%）；至暗之谜范围内敌人受伤 +30% */
@@ -9484,7 +9484,7 @@ public class Chimera {
         bumpItemInt(targetPlayer, Moditems.Pyric_Corpus.get(),
                 ModDataComponents.PYRIC_EMBERS.get(), 1, 15);
 
-        targetPlayer.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, false), owner);
+        targetPlayer.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), owner);
     }
 
     /** True when the effect belongs to this mod. */
@@ -9523,7 +9523,7 @@ public class Chimera {
         int amp = Math.max(0, (int) Math.ceil(total / 4.0f) - 1);
 
         entity.addEffect(new MobEffectInstance(
-                net.minecraft.world.effect.MobEffects.ABSORPTION, ticks, amp, false, false));
+                net.minecraft.world.effect.MobEffects.ABSORPTION, ticks, amp, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         entity.setAbsorptionAmount(total);
     }
     /** 把龙灵状态镜像到物品（tooltip 显示） */
@@ -9566,7 +9566,7 @@ public class Chimera {
 
         data.putUUID("comrade_target", target.getUUID());
         target.addEffect(new MobEffectInstance(ModEffects.COMRADE,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 金黄色粒子 + 铁砧落地音效
         level.sendParticles(
@@ -9761,7 +9761,7 @@ public class Chimera {
         // 队友造成 → 白厄暴伤强化
         var srcEntity = event.getSource().getEntity();
         if (srcEntity instanceof Player ally && ally != player && getAllies(player, 5.0).contains(ally)) {
-            player.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -9787,16 +9787,16 @@ public class Chimera {
 
         if (hasLinkage(player, 8)) {
             player.addEffect(new MobEffectInstance(ModEffects.ETERNAL_BURNING,
-                    MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                    MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
 
         player.addEffect(new MobEffectInstance(ModEffects.KHASLANA,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 4 点毁伤 + 1 级弑魂之炽
         bumpItemInt(player, Moditems.Pyric_Corpus.get(),
                 ModDataComponents.KHASLANA_WOUNDS.get(), 4, 9999);
-        player.addEffect(new MobEffectInstance(ModEffects.SOUL_BLAZE, 600, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.SOUL_BLAZE, 600, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 7 格内生物数量 × 8 点毁伤
         int near = 0;
@@ -10248,7 +10248,7 @@ public class Chimera {
                 ModDataComponents.PYRIC_EMBERS.get(), 1, 15);
 
         if (applier instanceof Player ally && getAllies(player, 5.0).contains(ally)) {
-            player.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.PHAINON_CRIT_DMG, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -10448,9 +10448,9 @@ public class Chimera {
         data.putUUID("wonders_emanator", target.getUUID());
 
         target.addEffect(new MobEffectInstance(ModEffects.EMANATOR_OF_ELATION,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         target.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.GLOWING,
-                60, 0, false, false), player);
+                60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         wondersDust(level, target, 1.0f, 0.82f, 0.3f, 60);
         level.playSound(null, target.getX(), target.getY(), target.getZ(),
@@ -10476,7 +10476,7 @@ public class Chimera {
 
         addWillpower(player, -8);   // 消耗 8 点【愿力】
 
-        player.addEffect(new MobEffectInstance(ModEffects.FACES_OF_ELATION, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.FACES_OF_ELATION, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         // 七色烟花冲天
         float[][] fireworks = {
@@ -10607,7 +10607,7 @@ public class Chimera {
             if (next <= 0L) {
                 data.putLong("wonders_next", now + 400);
             } else if (now >= next) {
-                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
                 data.putLong("wonders_next", now + 400);
             }
         }
@@ -10921,7 +10921,7 @@ public class Chimera {
 
         data.putUUID("grit_foundation", target.getUUID());
         target.addEffect(new MobEffectInstance(ModEffects.FOUNDATION_AESTHETICS,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 黄色 + 蓝色粒子
         level.sendParticles(new net.minecraft.core.particles.DustParticleOptions(
@@ -10991,7 +10991,7 @@ public class Chimera {
             if (next <= 0L) {
                 data.putLong("grit_next", now + 400);
             } else if (now >= next) {
-                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
                 data.putLong("grit_next", now + 400);
             }
         }
@@ -11118,7 +11118,7 @@ public class Chimera {
             if (next <= 0L) {
                 data.putLong("ante_next", now + 400);
             } else if (now >= next) {
-                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 300, 0, false, false));
+                player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
                 data.putLong("ante_next", now + 400);
             }
         }
@@ -11435,7 +11435,7 @@ public class Chimera {
 
         if (!player.hasEffect(ModEffects.FEVER)) {
             player.addEffect(new MobEffectInstance(ModEffects.FEVER,
-                    MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                    MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
 
@@ -11534,7 +11534,7 @@ public class Chimera {
             max = (int) (player.getMaxHealth() * 0.70f);
             hp = max;
             player.addEffect(new MobEffectInstance(ModEffects.FEVER,
-                    MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                    MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             wingsStageJets(level, player);
         }
 
@@ -11667,7 +11667,7 @@ public class Chimera {
         }
 
         target.addEffect(new MobEffectInstance(ModEffects.SPECIAL_GUEST,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         player.getPersistentData().putUUID("wings_guest", target.getUUID());
 
         var speedAttr = target.getAttribute(
@@ -11749,7 +11749,7 @@ public class Chimera {
 
         var own = player.getEffect(ModEffects.STARBLAZER_VISIOSCAPE);
         if (own == null || own.getDuration() <= 60) {
-            player.addEffect(new MobEffectInstance(ModEffects.STARBLAZER_VISIOSCAPE, 300, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.STARBLAZER_VISIOSCAPE, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
 
         for (var ally : getAllies(player, 5.0)) {
@@ -11759,7 +11759,7 @@ public class Chimera {
 
             var eff = ally.getEffect(ModEffects.STARBLAZER_VISIOSCAPE);
             if (eff == null || eff.getDuration() <= 60) {
-                ally.addEffect(new MobEffectInstance(ModEffects.STARBLAZER_VISIOSCAPE, 300, 0, false, false), player);
+                ally.addEffect(new MobEffectInstance(ModEffects.STARBLAZER_VISIOSCAPE, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             }
         }
 
@@ -11815,13 +11815,13 @@ public class Chimera {
         if (!wearer) return;
 
         // 领航旗语
-        player.addEffect(new MobEffectInstance(ModEffects.NAVIGATORS_SEMAPHORE, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.NAVIGATORS_SEMAPHORE, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player || ally.distanceToSqr(player) > 25.0) continue;
             if (!(ally instanceof Player)) continue;
 
-            ally.addEffect(new MobEffectInstance(ModEffects.NAVIGATORS_SEMAPHORE, 300, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.NAVIGATORS_SEMAPHORE, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
 
         float attack = (float) player.getAttributeValue(
@@ -11876,7 +11876,7 @@ public class Chimera {
         int roll = attacker.getRandom().nextInt(2);
         var effect = roll == 0 ? ModEffects.PROTOCOL_VERDICT : ModEffects.PROTOCOL_DECIMATION;
 
-        attacker.addEffect(new MobEffectInstance(effect, 200, 0, false, false));
+        attacker.addEffect(new MobEffectInstance(effect, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
     // ===== All Karma Comes Due =====
 
@@ -12061,7 +12061,7 @@ public class Chimera {
             karmaParticles(level, other);
         }
 
-        player.addEffect(new MobEffectInstance(ModEffects.INFINITE_FURY, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.INFINITE_FURY, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
     }
 
     /** 无量忿怒：致命伤害免死 + 50% 治疗 + 开天剑气 */
@@ -12251,7 +12251,7 @@ public class Chimera {
         if (mmr >= 60) {
             if (!player.hasEffect(ModEffects.GODMODE_PLAYER)) {
                 player.addEffect(new MobEffectInstance(ModEffects.GODMODE_PLAYER,
-                        MobEffectInstance.INFINITE_DURATION, 0, false, false));
+                        MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             }
             speedAttr.addOrUpdateTransientModifier(
                     new net.minecraft.world.entity.ai.attributes.AttributeModifier(
@@ -12318,7 +12318,7 @@ public class Chimera {
         }
         if (now < next) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         data.putLong("carry_next", now + 400);
     }
 
@@ -12428,7 +12428,7 @@ public class Chimera {
         } else if (roll == 1) {
             restoreFood(player, 4);
         } else {
-            player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 60, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 60, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
     }
     /** 淡青色 + 淡紫色粒子 */
@@ -12576,7 +12576,7 @@ public class Chimera {
         }
         if (now < next) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         data.putLong("youth_next", now + 400);
     }
 
@@ -12773,7 +12773,7 @@ public class Chimera {
             restoreFood(player, 2);
         }
 
-        target.addEffect(new MobEffectInstance(ModEffects.BAIT, 1200, 0, false, false), player);
+        target.addEffect(new MobEffectInstance(ModEffects.BAIT, 1200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         applyBaitArmor(target, 1200);
 
         addRancorCharges(player, 1);
@@ -12893,7 +12893,7 @@ public class Chimera {
         // 爻光·穿透强化（15 秒，持续刷新）
         var yao = player.getEffect(ModEffects.YAO_GUANG_PEN);
         if (yao == null || yao.getDuration() <= 60) {
-            player.addEffect(new MobEffectInstance(ModEffects.YAO_GUANG_PEN, 300, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.YAO_GUANG_PEN, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
 
         for (var ally : getAllies(player, 5.0)) {
@@ -12902,7 +12902,7 @@ public class Chimera {
 
             var allyYao = ally.getEffect(ModEffects.YAO_GUANG_PEN);
             if (allyYao == null || allyYao.getDuration() <= 60) {
-                ally.addEffect(new MobEffectInstance(ModEffects.YAO_GUANG_PEN, 300, 0, false, false), player);
+                ally.addEffect(new MobEffectInstance(ModEffects.YAO_GUANG_PEN, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             }
         }
 
@@ -12919,7 +12919,7 @@ public class Chimera {
         }
         if (now < next) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         data.putLong("behold_next", now + 400);
     }
 
@@ -13020,7 +13020,7 @@ public class Chimera {
 
         for (var target : targets) {
             hurtThroughArmor(target, attack * 1.00f, player);
-            target.addEffect(new MobEffectInstance(ModEffects.SINISTER_WHISPER, 300, 0, false, false), player);
+            target.addEffect(new MobEffectInstance(ModEffects.SINISTER_WHISPER, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
 
         for (int i = 0; i < 5; i++) {
@@ -13065,7 +13065,7 @@ public class Chimera {
         }
         if (now < next) return;
 
-        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.CERTIFIED_BANGER, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         data.putLong("sparx_next", now + 400);
     }
 
@@ -13175,7 +13175,7 @@ public class Chimera {
 
         data.putUUID("dance_target", target.getUUID());
         target.addEffect(new MobEffectInstance(ModEffects.DANCE_PARTNER,
-                MobEffectInstance.INFINITE_DURATION, 0, false, false), player);
+                MobEffectInstance.INFINITE_DURATION, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         // 紫色粒子 + 火焰环境音
         level.sendParticles(
@@ -13313,7 +13313,7 @@ public class Chimera {
             if (attacker.distanceToSqr(owner) > 25.0) continue;
             if (!isAllyAttacker(owner, attacker)) continue;
 
-            owner.addEffect(new MobEffectInstance(ModEffects.KING_BURDEN, 300, 0, false, false), attacker);
+            owner.addEffect(new MobEffectInstance(ModEffects.KING_BURDEN, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), attacker);
             addKingAmusement(owner, 1);
         }
     }
@@ -13346,7 +13346,7 @@ public class Chimera {
         if (amusement < 10) return;
 
         addKingAmusement(player, -10);
-        player.addEffect(new MobEffectInstance(ModEffects.KING_ACKNOWLEDGEMENT, 300, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.KING_ACKNOWLEDGEMENT, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         if (!(player.level() instanceof ServerLevel level)) return;
 
@@ -13509,7 +13509,7 @@ public class Chimera {
 
         if (selfWearer != null
                 && countCharmItems(selfWearer, Moditems.Gem_Magecraft.get()) > 0) {
-            attacker.addEffect(new MobEffectInstance(ModEffects.RIN_CRIT_DMG, 200, 0, false, false));
+            attacker.addEffect(new MobEffectInstance(ModEffects.RIN_CRIT_DMG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
             addGemEnergy(selfWearer, 1);
         }
 
@@ -13522,7 +13522,7 @@ public class Chimera {
 
             if (selfWearer != null && owner == selfWearer) continue;   // 已在上面处理过
 
-            attacker.addEffect(new MobEffectInstance(ModEffects.RIN_CRIT_DMG, 200, 0, false, false), owner);
+            attacker.addEffect(new MobEffectInstance(ModEffects.RIN_CRIT_DMG, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), owner);
             addGemEnergy(owner, 1);
         }
     }
@@ -13747,7 +13747,7 @@ public class Chimera {
             if (attacker.distanceToSqr(owner) > 25.0) continue;
             if (!isAllyAttacker(owner, attacker)) continue;
 
-            owner.addEffect(new MobEffectInstance(ModEffects.SABER_DAMAGE_BOOST, 200, 0, false, false), attacker);
+            owner.addEffect(new MobEffectInstance(ModEffects.SABER_DAMAGE_BOOST, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), attacker);
             addCoreResonance(owner, 3);
         }
     }
@@ -14159,14 +14159,14 @@ public class Chimera {
         float bonus = 0.24f + 0.12f * ownerCrit;
 
         player.getPersistentData().putFloat("mem_crit_bonus", bonus);
-        player.addEffect(new MobEffectInstance(ModEffects.MEM_CRIT_DMG, 40, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.MEM_CRIT_DMG, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
 
             ally.getPersistentData().putFloat("mem_crit_bonus", bonus);
-            ally.addEffect(new MobEffectInstance(ModEffects.MEM_CRIT_DMG, 40, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.MEM_CRIT_DMG, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
     }
 
@@ -14254,7 +14254,7 @@ public class Chimera {
                 ModDataComponents.MEM_CHARGE.get(), -100, 100);
         mirrorMem(player);
 
-        target.addEffect(new MobEffectInstance(ModEffects.MEM_SUPPORT, 300, 0, false, false), player);
+        target.addEffect(new MobEffectInstance(ModEffects.MEM_SUPPORT, 300, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
         memParticles(level, target.getX(), target.getY() + target.getBbHeight() * 0.5, target.getZ(), 80);
         level.playSound(null, target.getX(), target.getY(), target.getZ(),
@@ -14454,23 +14454,23 @@ public class Chimera {
             }
         }
 
-        player.addEffect(new MobEffectInstance(ModEffects.CYRENE_BOOST, 40, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.CYRENE_BOOST, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         boolean needDomain = player.getEffect(ModEffects.CYRENE_DOMAIN) == null
                 || player.getEffect(ModEffects.CYRENE_DOMAIN).getDuration() <= 60;
         if (needDomain) {
-            player.addEffect(new MobEffectInstance(ModEffects.CYRENE_DOMAIN, 200, 0, false, false));
+            player.addEffect(new MobEffectInstance(ModEffects.CYRENE_DOMAIN, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
         }
 
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
             if (ally.distanceToSqr(player) > 25.0) continue;
 
-            ally.addEffect(new MobEffectInstance(ModEffects.CYRENE_BOOST, 40, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.CYRENE_BOOST, 40, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
 
             var domain = ally.getEffect(ModEffects.CYRENE_DOMAIN);
             if (domain == null || domain.getDuration() <= 60) {
-                ally.addEffect(new MobEffectInstance(ModEffects.CYRENE_DOMAIN, 200, 0, false, false), player);
+                ally.addEffect(new MobEffectInstance(ModEffects.CYRENE_DOMAIN, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
             }
         }
     }
@@ -14501,7 +14501,7 @@ public class Chimera {
 
         // 回满饥饿 + 献予一切生命
         restoreFood(player, 20);
-        player.addEffect(new MobEffectInstance(ModEffects.THIS_ODE, 200, 0, false, false));
+        player.addEffect(new MobEffectInstance(ModEffects.THIS_ODE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
         for (var ally : getAllies(player, 5.0)) {
             if (ally == player) continue;
@@ -14510,7 +14510,7 @@ public class Chimera {
             if (ally instanceof Player allyPlayer) {
                 restoreFood(allyPlayer, 20);
             }
-            ally.addEffect(new MobEffectInstance(ModEffects.THIS_ODE, 200, 0, false, false), player);
+            ally.addEffect(new MobEffectInstance(ModEffects.THIS_ODE, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), player);
         }
 
         // 真我之诗：召唤范围伤害 + 额外随机目标
@@ -14748,15 +14748,15 @@ public class Chimera {
 
         // 理性：目标获得 3 级弱点，佩戴者与队友获得【真知】
         if (heartsWearer && hasLinkage(attacker, 5)) {
-            target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, 2, false, false), attacker);
+            target.addEffect(new MobEffectInstance(ModEffects.WEAKNESS, 300, 2, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), attacker);
 
-            attacker.addEffect(new MobEffectInstance(ModEffects.TRUTH, 200, 0, false, false));
+            attacker.addEffect(new MobEffectInstance(ModEffects.TRUTH, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()));
 
             if (attacker.level() instanceof ServerLevel serverLevel) {
                 for (var ally : getAllies(attacker, 5.0)) {
                     if (ally == attacker) continue;
                     if (ally.distanceToSqr(attacker) > 25.0) continue;
-                    ally.addEffect(new MobEffectInstance(ModEffects.TRUTH, 200, 0, false, false), attacker);
+                    ally.addEffect(new MobEffectInstance(ModEffects.TRUTH, 200, 0, false, com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get(), com.xiaoleikt.chimera.Config.SHOW_ALL_EFFECTS.get()), attacker);
                 }
             }
         }
