@@ -1032,10 +1032,6 @@
   "chimera.configuration.title": "缝合怪 配置",
   "chimera.configuration.section.chimera.common.toml": "缝合怪 通用配置",
   "chimera.configuration.section.chimera.common.toml.title": "缝合怪 通用配置",
-  "chimera.configuration.items": "物品列表",
-  "chimera.configuration.logDirtBlock": "输出泥土方块日志",
-  "chimera.configuration.magicNumberIntroduction": "魔法数字文本",
-  "chimera.configuration.magicNumber": "魔法数字",
   "chimera.configuration.showAllEffects": "显示所有状态效果",
   "chimera.configuration.showAllEffects.tooltip": "开启后，游戏界面会显示本模组施加的全部状态效果图标（默认关闭，仅显示少数关键效果）"
 

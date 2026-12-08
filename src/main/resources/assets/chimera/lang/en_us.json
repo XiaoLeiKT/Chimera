@@ -1033,10 +1033,6 @@
   "chimera.configuration.title": "Chimera Configs",
   "chimera.configuration.section.chimera.common.toml": "Chimera Configs",
   "chimera.configuration.section.chimera.common.toml.title": "Chimera Configs",
-  "chimera.configuration.items": "Item List",
-  "chimera.configuration.logDirtBlock": "Log Dirt Block",
-  "chimera.configuration.magicNumberIntroduction": "Magic Number Text",
-  "chimera.configuration.magicNumber": "Magic Number",
   "chimera.configuration.showAllEffects": "Show All Effects",
   "chimera.configuration.showAllEffects.tooltip": "When enabled, all Chimera mob effect icons are shown on the HUD (default off)."
 }
