@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "minecraft:redstone_block" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "HHH",
+    "HTH",
+    "HHH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/blood_for_blood"
+  }
+}

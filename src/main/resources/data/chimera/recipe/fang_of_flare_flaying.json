@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": { "item": "minecraft:string" },
+    "P": { "item": "minecraft:leather" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Z": { "item": "minecraft:purple_dye" }
+  },
+  "pattern": [
+    "XXX",
+    "PTX",
+    "ZXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/fang_of_flare_flaying"
+  }
+}

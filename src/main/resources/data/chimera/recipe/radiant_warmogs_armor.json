@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Y": { "item": "minecraft:glowstone" },
+    "W": { "item": "chimera:advanced/warmogs_armor" }
+  },
+  "pattern": [
+    "GYG",
+    "YWY",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/radiant_warmogs_armor"
+  }
+}

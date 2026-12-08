@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "chimera:intermediate/guerrilla_machete" },
+    "S": { "item": "chimera:intermediate/sage_codex" }
+  },
+  "pattern": [
+    " D ",
+    "GDS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/rune_sword"
+  }
+}

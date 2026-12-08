@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "chimera:basic/lightfoot_shoes" },
+    "D": { "item": "minecraft:diamond" },
+    "R": { "item": "chimera:basic/resilient_agate" }
+  },
+  "pattern": [
+    "LDR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/boots_of_deftness"
+  }
+}

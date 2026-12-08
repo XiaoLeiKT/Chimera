@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:intermediate/storm_sword" },
+    "D": { "item": "minecraft:diamond" },
+    "A": { "item": "minecraft:iron_axe" },
+    "C": { "item": "chimera:intermediate/clandestine_cape" }
+  },
+  "pattern": [
+    "SAC",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/demonsbane"
+  }
+}

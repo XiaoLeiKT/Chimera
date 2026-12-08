@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_sword" },
+    "N": { "item": "chimera:intermediate/nettle_gauntlet" },
+    "C": { "item": "minecraft:ice" },
+    "F": { "item": "chimera:intermediate/frosthold_targe" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " I ",
+    "NCF",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/ice_mark_grip"
+  }
+}

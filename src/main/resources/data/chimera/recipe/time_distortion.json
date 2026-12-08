@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": { "item": "chimera:basic/talent_core" },
+    "M": { "item": "minecraft:stick" },
+    "G": { "item": "minecraft:clock" }
+  },
+  "pattern": [
+    "   ",
+    " TM",
+    "  G"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/time_distortion"
+  }
+}

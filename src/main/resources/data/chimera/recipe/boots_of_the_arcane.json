@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "chimera:basic/lightfoot_shoes" },
+    "D": { "item": "minecraft:diamond" },
+    "S": { "item": "chimera:basic/sapphire" }
+  },
+  "pattern": [
+    "LDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/boots_of_the_arcane"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:glass" },
+    "D": { "item": "minecraft:iron_ingot" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "H": { "item": "minecraft:red_dye" },
+    "Z": { "item": "minecraft:purple_dye" },
+    "Y": { "item": "minecraft:yellow_dye" }
+  },
+  "pattern": [
+    "GGG",
+    "DTD",
+    "HZY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/ninja_tech_endurance_gauge"
+  }
+}

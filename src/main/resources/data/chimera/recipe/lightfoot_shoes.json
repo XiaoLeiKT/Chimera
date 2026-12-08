@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "B": { "item": "minecraft:leather_boots" }
+  },
+  "pattern": [
+    "L L",
+    "LBL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/lightfoot_shoes"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "chimera:intermediate/cloud_piercer" },
+    "S": { "item": "chimera:basic/swiftstrike_lance" },
+    "B": { "item": "minecraft:bow" }
+  },
+  "pattern": [
+    "CBS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/sunchaser"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": { "item": "chimera:basic/talent_core" },
+    "L": { "item": "minecraft:diamond_hoe" },
+    "Z": { "item": "minecraft:purple_dye" }
+  },
+  "pattern": [
+    "   ",
+    " TL",
+    "ZZZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/resurgence"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chimera:item/advanced/fortune_follows_where_virtue_spreads"
+  }
+}

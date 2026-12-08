@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:lapis_lazuli" },
+    "R": { "item": "minecraft:redstone" },
+    "S": { "item": "chimera:intermediate/stone_of_sorcery" },
+    "D": { "item": "minecraft:diamond" },
+    "Y": { "item": "chimera:intermediate/cloudspirit_wood" },
+    "W": { "item": "minecraft:stick" }
+  },
+  "pattern": [
+    "B R",
+    "SDY",
+    "W W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/stave_of_sorcery"
+  }
+}

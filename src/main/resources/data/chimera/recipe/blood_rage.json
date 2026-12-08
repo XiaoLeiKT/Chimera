@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "chimera:intermediate/storm_sword" },
+    "R": { "item": "minecraft:redstone_block" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "III",
+    "SRB",
+    "IDI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/blood_rage"
+  }
+}

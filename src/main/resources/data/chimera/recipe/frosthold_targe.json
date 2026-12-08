@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": { "item": "chimera:basic/cloth_jerkin" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "F": { "item": "chimera:basic/flowborn_crystal" }
+  },
+  "pattern": [
+    "CGF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/frosthold_targe"
+  }
+}

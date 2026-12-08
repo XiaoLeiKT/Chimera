@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "P": { "item": "minecraft:paper" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "pattern": [
+    "GPG",
+    "PRP",
+    "GPG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/mystic_page"
+  }
+}

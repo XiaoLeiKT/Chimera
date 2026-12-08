@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "chimera:basic/dagger" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "P": { "item": "chimera:basic/plume_of_enchantment" }
+  },
+  "pattern": [
+    "DGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/berserker_fury"
+  }
+}

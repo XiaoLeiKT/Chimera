@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "V": { "item": "chimera:basic/vampiric_scythe" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "I": { "item": "chimera:basic/iron_sword" }
+  },
+  "pattern": [
+    "VGI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/bloodsoul"
+  }
+}

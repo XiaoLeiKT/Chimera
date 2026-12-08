@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chimera:item/advanced/of_virtue_forms_unfold"
+  }
+}

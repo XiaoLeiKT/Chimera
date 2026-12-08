@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:amethyst_block" },
+    "Y": { "item": "chimera:intermediate/cloudspirit_wood" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "chimera:intermediate/grand_staff" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " Z ",
+    "YIG",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/void_staff"
+  }
+}

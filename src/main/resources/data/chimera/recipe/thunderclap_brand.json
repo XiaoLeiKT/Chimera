@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "chimera:basic/iron_sword" },
+    "G": { "item": "chimera:basic/boxing_gloves" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "pattern": [
+    " I ",
+    "S G",
+    " L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/thunderclap_brand"
+  }
+}

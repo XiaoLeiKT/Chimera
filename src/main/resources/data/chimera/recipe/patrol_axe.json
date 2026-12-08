@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "chimera:basic/hunting_knife" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "R": { "item": "chimera:basic/resilient_agate" }
+  },
+  "pattern": [
+    " G ",
+    "RHR",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/patrol_axe"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "J": { "item": "minecraft:iron_sword" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "B": { "item": "minecraft:ice" }
+  },
+  "pattern": [
+    "J J",
+    "JTJ",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/one_with_the_sword"
+  }
+}

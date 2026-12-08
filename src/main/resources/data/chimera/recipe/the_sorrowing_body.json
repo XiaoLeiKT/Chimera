@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "Y": { "item": "minecraft:feather" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "M": { "item": "minecraft:vine" }
+  },
+  "pattern": [
+    " G ",
+    "YTY",
+    "M M"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/the_sorrowing_body"
+  }
+}

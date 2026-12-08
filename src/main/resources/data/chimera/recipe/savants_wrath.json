@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:purple_dye" },
+    "G": { "item": "chimera:intermediate/grand_staff" },
+    "P": { "item": "minecraft:leather_helmet" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " Z ",
+    "GPG",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/savants_wrath"
+  }
+}

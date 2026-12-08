@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Y": { "item": "minecraft:glowstone" },
+    "L": { "item": "minecraft:lime_dye" }
+  },
+  "pattern": [
+    "DGD",
+    "DTD",
+    "YLY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/chrysalid_pyronexus"
+  }
+}

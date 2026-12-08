@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:glass" },
+    "Y": { "item": "minecraft:poppy" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "BYB",
+    "YTY",
+    "BYB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/red_herring"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Y": { "item": "minecraft:glowstone" },
+    "S": { "item": "chimera:intermediate/spear_of_shojin" }
+  },
+  "pattern": [
+    "GYG",
+    "YSY",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/radiant_spear_of_shojin"
+  }
+}

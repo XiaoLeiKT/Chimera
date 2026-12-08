@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:yellow_stained_glass" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "H": { "item": "minecraft:yellow_dye" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "S": { "item": "minecraft:potion", "potion": "minecraft:water" }
+  },
+  "pattern": [
+    "BIB",
+    "HTH",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/ante_up_the_abyss"
+  }
+}

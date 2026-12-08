@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_chestplate" },
+    "C": { "item": "chimera:intermediate/clandestine_cape" },
+    "G": { "item": "minecraft:emerald" },
+    "A": { "item": "chimera:intermediate/agate_heart_mirror" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " I ",
+    "CGA",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/longnight_guardian"
+  }
+}

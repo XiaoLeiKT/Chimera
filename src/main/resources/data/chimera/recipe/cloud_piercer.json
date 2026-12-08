@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "chimera:basic/dagger" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "chimera:basic/boxing_gloves" }
+  },
+  "pattern": [
+    "DGB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/cloud_piercer"
+  }
+}

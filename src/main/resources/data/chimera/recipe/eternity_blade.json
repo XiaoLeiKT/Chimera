@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:intermediate/storm_sword" },
+    "T": { "item": "chimera:basic/thunderclap_brand" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "minecraft:iron_sword" }
+  },
+  "pattern": [
+    "SIT",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/eternity_blade"
+  }
+}

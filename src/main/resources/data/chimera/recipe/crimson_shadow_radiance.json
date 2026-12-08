@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": { "item": "chimera:intermediate/extreme_shadow" },
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "L": { "item": "minecraft:glass" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" }
+  },
+  "pattern": [
+    "LGL",
+    "LBL",
+    "DGE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/crimson_shadow_radiance"
+  }
+}

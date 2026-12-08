@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:diamond" },
+    "P": { "item": "minecraft:leather" },
+    "N": { "item": "minecraft:netherite_ingot" }
+  },
+  "pattern": [
+    "IPI",
+    "PNP",
+    "IPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:items/netherite_armor_repair_kit"
+  }
+}

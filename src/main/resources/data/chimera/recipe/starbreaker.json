@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "chimera:intermediate/corona" },
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "minecraft:bone_block" },
+    "S": { "item": "chimera:basic/swiftstrike_lance" }
+  },
+  "pattern": [
+    " G ",
+    "IDS",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/starbreaker"
+  }
+}

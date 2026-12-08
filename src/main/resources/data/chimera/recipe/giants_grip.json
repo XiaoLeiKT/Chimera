@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "P": { "item": "chimera:intermediate/patrol_axe" },
+    "S": { "item": "chimera:intermediate/swift_armor" }
+  },
+  "pattern": [
+    " D ",
+    "PDS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/giants_grip"
+  }
+}

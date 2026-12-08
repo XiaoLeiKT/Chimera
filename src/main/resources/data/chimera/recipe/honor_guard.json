@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": { "item": "chimera:basic/knowledge_gem" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "R": { "item": "chimera:basic/resilient_agate" }
+  },
+  "pattern": [
+    "GGG",
+    "GKG",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/honor_guard"
+  }
+}

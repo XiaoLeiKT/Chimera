@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": { "item": "chimera:intermediate/meteor" },
+    "N": { "item": "chimera:intermediate/nettle_gauntlet" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "minecraft:iron_sword" },
+    "B": { "item": "minecraft:lapis_lazuli" }
+  },
+  "pattern": [
+    " I ",
+    "MBN",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/pure_sky"
+  }
+}

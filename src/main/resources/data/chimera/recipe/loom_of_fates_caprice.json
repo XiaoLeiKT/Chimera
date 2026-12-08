@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "minecraft:purple_dye" },
+    "Z": { "item": "minecraft:paper" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "SZS",
+    "ZTZ",
+    "SZS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/loom_of_fates_caprice"
+  }
+}

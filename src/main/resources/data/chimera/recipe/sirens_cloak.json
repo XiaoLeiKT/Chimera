@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": { "item": "minecraft:leather" },
+    "Z": { "item": "minecraft:purple_dye" },
+    "C": { "item": "chimera:intermediate/clandestine_cape" },
+    "X": { "item": "minecraft:leather_chestplate" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "PZP",
+    "CXC",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/sirens_cloak"
+  }
+}

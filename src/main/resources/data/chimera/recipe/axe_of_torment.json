@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "M": { "item": "chimera:intermediate/meteor" },
+    "I": { "item": "chimera:intermediate/corona" },
+    "A": { "item": "minecraft:iron_axe" },
+    "B": { "item": "minecraft:black_dye" }
+  },
+  "pattern": [
+    " A ",
+    "MBI",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/axe_of_torment"
+  }
+}

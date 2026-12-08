@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "N": { "item": "chimera:intermediate/nettle_gauntlet" },
+    "T": { "item": "minecraft:iron_chestplate" },
+    "G": { "item": "chimera:intermediate/guardian_armor" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "I I",
+    "NTG",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/spikemail"
+  }
+}

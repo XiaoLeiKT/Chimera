@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "M": { "item": "minecraft:wheat" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "W": { "item": "minecraft:bowl" },
+    "I": { "item": "minecraft:iron_sword" }
+  },
+  "pattern": [
+    "  G",
+    "MTG",
+    "W I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/dragon_reactor_core"
+  }
+}

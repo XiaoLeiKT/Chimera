@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "chimera:basic/hunting_knife" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "I": { "item": "chimera:basic/iron_sword" }
+  },
+  "pattern": [
+    " G ",
+    "IHI",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/chasing_blade"
+  }
+}

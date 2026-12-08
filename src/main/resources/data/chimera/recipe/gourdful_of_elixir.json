@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "minecraft:water_bucket" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Y": { "item": "minecraft:cod" }
+  },
+  "pattern": [
+    "   ",
+    "STS",
+    "YYY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/gourdful_of_elixir"
+  }
+}

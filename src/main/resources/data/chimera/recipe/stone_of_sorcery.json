@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:basic/spell_tome" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "P": { "item": "chimera:basic/plume_of_enchantment" }
+  },
+  "pattern": [
+    "SGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/stone_of_sorcery"
+  }
+}

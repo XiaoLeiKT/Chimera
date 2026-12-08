@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chimera:item/advanced/five_peas_in_a_pod"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "A": { "item": "chimera:basic/anti_magic_cloak" }
+  },
+  "pattern": [
+    "   ",
+    "AGA",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/dragons_claw"
+  }
+}

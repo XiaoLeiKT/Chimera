@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:firework_rocket" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    " Y ",
+    "YTY",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/busy_as_tribbie"
+  }
+}

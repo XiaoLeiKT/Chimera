@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": { "item": "minecraft:ice" },
+    "B": { "item": "minecraft:blue_ice" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "chimera:intermediate/corona" },
+    "S": { "item": "chimera:intermediate/swiftstrike_spear" }
+  },
+  "pattern": [
+    "C B",
+    "IDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/deepfrost_siege"
+  }
+}

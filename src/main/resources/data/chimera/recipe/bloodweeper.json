@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "chimera:intermediate/bloodsoul" },
+    "I": { "item": "chimera:intermediate/corona" },
+    "D": { "item": "minecraft:diamond" },
+    "R": { "item": "minecraft:iron_sword" },
+    "M": [
+      { "item": "minecraft:chicken" },
+      { "item": "minecraft:beef" },
+      { "item": "minecraft:mutton" },
+      { "item": "minecraft:porkchop" }
+    ]
+  },
+  "pattern": [
+    " R ",
+    "BMI",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/bloodweeper"
+  }
+}

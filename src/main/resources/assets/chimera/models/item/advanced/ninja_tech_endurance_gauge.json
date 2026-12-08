@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chimera:item/advanced/ninja_tech_endurance_gauge"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "chimera:basic/cloth_jerkin" },
+    "B": { "item": "chimera:basic/boxing_gloves" }
+  },
+  "pattern": [
+    "   ",
+    "CGB",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/steadfast_heart"
+  }
+}

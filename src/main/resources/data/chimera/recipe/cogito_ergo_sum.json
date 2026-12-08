@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:book" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "W": { "item": "minecraft:white_dye" }
+  },
+  "pattern": [
+    "   ",
+    "BTW",
+    "  W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/cogito_ergo_sum"
+  }
+}

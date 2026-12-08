@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": { "item": "minecraft:pink_dye" },
+    "X": { "item": "minecraft:nether_star" },
+    "Y": { "item": "minecraft:pink_tulip" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "FXF",
+    "YTY",
+    "FYF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/hearts_gather_as_one"
+  }
+}

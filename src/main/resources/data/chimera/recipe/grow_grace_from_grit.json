@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "minecraft:yellow_dye" },
+    "B": { "item": "minecraft:light_blue_dye" },
+    "Z": { "item": "minecraft:magenta_dye" },
+    "S": { "item": "minecraft:prismarine_shard" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "P": { "item": "minecraft:prismarine_crystals" },
+    "Y": { "item": "minecraft:nautilus_shell" }
+  },
+  "pattern": [
+    "HBZ",
+    "STS",
+    "PYP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/grow_grace_from_grit"
+  }
+}

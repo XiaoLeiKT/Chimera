@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "M": [
+      { "item": "minecraft:porkchop" },
+      { "item": "minecraft:mutton" },
+      { "item": "minecraft:beef" },
+      { "item": "minecraft:chicken" }
+    ]
+  },
+  "pattern": [
+    "GGG",
+    " GM",
+    "  G"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/vampiric_scythe"
+  }
+}

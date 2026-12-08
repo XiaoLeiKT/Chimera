@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "D": { "item": "chimera:basic/dagger" },
+    "A": { "item": "chimera:basic/anti_magic_cloak" }
+  },
+  "pattern": [
+    "   ",
+    "DGA",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/krakens_wrath"
+  }
+}

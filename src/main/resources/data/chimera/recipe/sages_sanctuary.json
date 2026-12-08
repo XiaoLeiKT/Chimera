@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": { "item": "minecraft:totem_of_undying" },
+    "H": { "item": "chimera:intermediate/heaven_and_earth_stone" },
+    "I": { "item": "minecraft:iron_chestplate" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " F ",
+    "HIB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/sages_sanctuary"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "minecraft:yellow_dye" },
+    "J": { "item": "minecraft:iron_sword" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "K": { "item": "minecraft:armor_stand" }
+  },
+  "pattern": [
+    "HHH",
+    "JTK",
+    "H J"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/sword_dance_of_the_golden_rose"
+  }
+}

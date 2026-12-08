@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "L": { "item": "minecraft:light_blue_dye" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "GGG",
+    "LTL",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/ave_imperator"
+  }
+}

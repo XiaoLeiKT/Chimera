@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:golden_helmet" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "S": { "item": "minecraft:trident" },
+    "B": { "item": "minecraft:golden_boots" }
+  },
+  "pattern": [
+    " G ",
+    " TS",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/prana_extirpated"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "L": { "item": "minecraft:obsidian" },
+    "D": { "item": "minecraft:diamond" },
+    "E": { "item": "chimera:intermediate/extreme_shadow" }
+  },
+  "pattern": [
+    "G G",
+    "BLD",
+    "G E"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/crimson_shadow_wolfsprint"
+  }
+}

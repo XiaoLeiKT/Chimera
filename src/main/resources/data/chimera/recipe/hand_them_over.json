@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "minecraft:purple_dye" },
+    "P": { "item": "minecraft:leather_helmet" },
+    "Z": { "item": "minecraft:amethyst_shard" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "M": { "item": "minecraft:stick" }
+  },
+  "pattern": [
+    "SPZ",
+    " TM",
+    "  M"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/hand_them_over"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:basic/spell_tome" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "M": { "item": "chimera:basic/mystic_page" }
+  },
+  "pattern": [
+    "SGM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/blood_clan_grimoire"
+  }
+}

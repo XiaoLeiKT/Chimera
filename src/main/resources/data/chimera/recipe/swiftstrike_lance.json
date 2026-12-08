@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_sword" },
+    "W": { "item": "minecraft:stick" },
+    "F": { "item": "chimera:basic/plume_of_enchantment" }
+  },
+  "pattern": [
+    "  I",
+    "FWF",
+    "W  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/swiftstrike_lance"
+  }
+}

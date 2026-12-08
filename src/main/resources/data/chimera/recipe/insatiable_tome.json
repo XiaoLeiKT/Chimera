@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "minecraft:book" },
+    "B": { "item": "chimera:intermediate/blood_clan_grimoire" },
+    "Z": { "item": "minecraft:amethyst_shard" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "S S",
+    "BZB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/insatiable_tome"
+  }
+}

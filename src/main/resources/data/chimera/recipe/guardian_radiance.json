@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "minecraft:glass" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" },
+    "H": { "item": "chimera:intermediate/honor_guard" }
+  },
+  "pattern": [
+    "LGL",
+    "LBL",
+    "DGH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/guardian_radiance"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chimera:item/advanced/first_light_heals_the_world"
+  }
+}

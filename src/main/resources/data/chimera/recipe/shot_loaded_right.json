@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "J": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "minecraft:black_dye" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "JBJ",
+    "BTB",
+    "JBJ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/shot_loaded_right"
+  }
+}

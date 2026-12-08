@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": { "item": "minecraft:iron_block" },
+    "K": { "item": "minecraft:gold_block" },
+    "I": { "item": "minecraft:iron_chestplate" }
+  },
+  "pattern": [
+    "EKE",
+    "KIK",
+    "EKE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/crownguard"
+  }
+}

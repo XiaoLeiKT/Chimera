@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "S": { "item": "minecraft:chain" },
+    "J": { "item": "minecraft:golden_sword" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "GSG",
+    "JTJ",
+    "GSG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/amuse_me_to_the_fullest"
+  }
+}

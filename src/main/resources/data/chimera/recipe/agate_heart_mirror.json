@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": { "item": "chimera:basic/resilient_agate" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "P": { "item": "chimera:basic/plume_of_enchantment" }
+  },
+  "pattern": [
+    "RGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/agate_heart_mirror"
+  }
+}

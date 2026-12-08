@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:feather" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "J": { "item": "minecraft:iron_sword" }
+  },
+  "pattern": [
+    "Y Y",
+    " TJ",
+    "Y Y"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/thunderhunt"
+  }
+}

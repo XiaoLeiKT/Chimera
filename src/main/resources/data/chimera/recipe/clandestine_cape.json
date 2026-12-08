@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": { "item": "chimera:basic/resilient_agate" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "A": { "item": "chimera:basic/anti_magic_cloak" }
+  },
+  "pattern": [
+    "RGA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/clandestine_cape"
+  }
+}

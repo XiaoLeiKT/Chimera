@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:basic/spell_tome" },
+    "G": { "item": "minecraft:gold_ingot" }
+  },
+  "pattern": [
+    "SGS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/grand_staff"
+  }
+}

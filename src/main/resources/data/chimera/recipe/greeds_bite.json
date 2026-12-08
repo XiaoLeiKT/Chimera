@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "chimera:intermediate/chasing_blade" },
+    "M": { "item": "chimera:intermediate/meteor" }
+  },
+  "pattern": [
+    " D ",
+    "CDM",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/greeds_bite"
+  }
+}

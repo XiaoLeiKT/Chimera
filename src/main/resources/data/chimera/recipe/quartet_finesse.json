@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": { "item": "minecraft:brick" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "M": { "item": "minecraft:coal" }
+  },
+  "pattern": [
+    "WTW",
+    "WWW",
+    "WMW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/quartet_finesse"
+  }
+}

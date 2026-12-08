@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "Y": { "item": "minecraft:feather" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    " G ",
+    "YTY",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/tonal_resonance"
+  }
+}

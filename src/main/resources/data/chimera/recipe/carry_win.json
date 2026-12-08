@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:bow" },
+    "N": { "item": "minecraft:tnt" },
+    "J": { "item": "minecraft:diamond_sword" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "H": { "item": "minecraft:redstone_block" }
+  },
+  "pattern": [
+    "BNB",
+    "JTJ",
+    "IHI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/carry_win"
+  }
+}

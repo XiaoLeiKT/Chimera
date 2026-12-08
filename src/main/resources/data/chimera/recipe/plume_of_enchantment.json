@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": { "item": "minecraft:stick" },
+    "Y": { "item": "minecraft:feather" },
+    "S": { "item": "minecraft:glowstone_dust" }
+  },
+  "pattern": [
+    "  S",
+    " Y ",
+    "W  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/plume_of_enchantment"
+  }
+}

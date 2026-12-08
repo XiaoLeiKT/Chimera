@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": { "item": "minecraft:white_wool" },
+    "B": { "item": "minecraft:black_stained_glass" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "S": { "item": "minecraft:water_bucket" }
+  },
+  "pattern": [
+    "MMM",
+    "BTB",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/first_light_heals_the_world"
+  }
+}

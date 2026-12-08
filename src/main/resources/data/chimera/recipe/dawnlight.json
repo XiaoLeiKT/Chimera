@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:glowstone" },
+    "F": { "item": "chimera:intermediate/frosthold_targe" },
+    "I": { "item": "minecraft:iron_chestplate" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " Y ",
+    "FIB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/dawnlight"
+  }
+}

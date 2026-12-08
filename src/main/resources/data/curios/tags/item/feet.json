@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "chimera:basic/lightfoot_shoes",
+    "chimera:intermediate/boots_of_fortitude",
+    "chimera:intermediate/boots_of_resistance",
+    "chimera:intermediate/boots_of_tranquility",
+    "chimera:intermediate/boots_of_the_arcane",
+    "chimera:intermediate/rapid_boots",
+    "chimera:intermediate/boots_of_deftness"
+  ]
+}

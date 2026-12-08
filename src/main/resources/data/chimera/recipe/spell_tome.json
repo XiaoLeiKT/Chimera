@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:book" },
+    "P": { "item": "minecraft:paper" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    "BBI",
+    "PPI",
+    "BBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/spell_tome"
+  }
+}

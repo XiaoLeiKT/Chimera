@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Y": { "item": "minecraft:glowstone" },
+    "D": { "item": "chimera:intermediate/dragons_claw" }
+  },
+  "pattern": [
+    "GYG",
+    "YDY",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/radiant_dragons_claw"
+  }
+}

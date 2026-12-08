@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:amethyst_shard" },
+    "Y": { "item": "chimera:intermediate/cloudspirit_wood" },
+    "G": { "item": "minecraft:bone_block" },
+    "S": { "item": "chimera:intermediate/swift_armor" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " Z ",
+    "YGS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/mask_of_agony"
+  }
+}

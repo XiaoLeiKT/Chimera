@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "S": { "item": "chimera:basic/sapphire" },
+    "B": { "item": "chimera:basic/boxing_gloves" }
+  },
+  "pattern": [
+    "   ",
+    "SGB",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/hand_of_justice"
+  }
+}

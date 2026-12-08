@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": { "item": "chimera:basic/resilient_agate" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "F": { "item": "chimera:basic/flowborn_crystal" }
+  },
+  "pattern": [
+    "RGF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/swift_armor"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:oak_sign" },
+    "Y": { "item": "minecraft:feather" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "L": { "item": "minecraft:blaze_rod" }
+  },
+  "pattern": [
+    "G G",
+    "YTY",
+    "L L"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/wings_heed_no_borders"
+  }
+}

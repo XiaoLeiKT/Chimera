@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": { "item": "minecraft:potion" },
+    "S": { "item": "chimera:intermediate/sage_codex" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "W": { "item": "chimera:intermediate/swift_armor" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " P ",
+    "SGW",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/holy_grail"
+  }
+}

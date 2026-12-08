@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "S": { "item": "chimera:intermediate/swiftstrike_spear" },
+    "F": { "item": "chimera:intermediate/forged_steel_blade" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    "III",
+    "SDF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/windchaser"
+  }
+}

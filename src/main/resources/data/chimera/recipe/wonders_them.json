@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:firework_rocket" },
+    "X": { "item": "minecraft:nether_star" },
+    "R": { "item": "minecraft:red_dye" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "B": { "item": "minecraft:book" },
+    "H": { "item": "minecraft:redstone_block" }
+  },
+  "pattern": [
+    "YXY",
+    "RTR",
+    "BHB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/wonders_them"
+  }
+}

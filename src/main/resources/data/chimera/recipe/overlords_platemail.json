@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": { "item": "minecraft:golden_apple" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "I": { "item": "minecraft:iron_chestplate" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " A ",
+    "BIB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/overlords_platemail"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "chimera:basic/dagger" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "I": { "item": "chimera:basic/iron_sword" }
+  },
+  "pattern": [
+    "DGI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/swiftstrike_spear"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": { "item": "minecraft:iron_axe" },
+    "F": { "item": "minecraft:blaze_powder" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    " A ",
+    "FTF",
+    "FFF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/victory_rush"
+  }
+}

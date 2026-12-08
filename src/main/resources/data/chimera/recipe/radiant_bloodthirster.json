@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Y": { "item": "minecraft:glowstone" },
+    "B": { "item": "chimera:intermediate/bloodthirster" }
+  },
+  "pattern": [
+    "GYG",
+    "YBY",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/radiant_bloodthirster"
+  }
+}

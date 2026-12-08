@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": { "item": "minecraft:pink_dye" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "B": { "item": "minecraft:writable_book" }
+  },
+  "pattern": [
+    "FFF",
+    "FTB",
+    "FFF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/almighty_companion"
+  }
+}

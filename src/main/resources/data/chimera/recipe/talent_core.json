@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "D": { "item": "minecraft:diamond_block" },
+    "X": { "item": "minecraft:netherite_ingot" },
+    "R": { "item": "minecraft:redstone_block" },
+    "T": { "item": "minecraft:iron_block" },
+    "Q": { "item": "minecraft:lapis_block" },
+    "M": { "item": "minecraft:coal_block" },
+    "L": { "item": "minecraft:emerald_block" }
+  },
+  "pattern": [
+    "GDG",
+    "TXL",
+    "RMQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/talent_core"
+  }
+}

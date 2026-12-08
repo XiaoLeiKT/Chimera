@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": { "item": "chimera:basic/talent_core" },
+    "Z": { "item": "minecraft:ender_pearl" },
+    "S": { "item": "minecraft:water_bucket" }
+  },
+  "pattern": [
+    "   ",
+    " TZ",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/righteous_heart"
+  }
+}

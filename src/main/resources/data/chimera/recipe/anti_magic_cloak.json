@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "B": { "item": "minecraft:blue_dye" }
+  },
+  "pattern": [
+    "LLL",
+    "B B",
+    "L L"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/anti_magic_cloak"
+  }
+}

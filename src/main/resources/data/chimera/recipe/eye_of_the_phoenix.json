@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:feather" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "R": { "item": "minecraft:redstone_block" },
+    "C": { "item": "chimera:intermediate/clandestine_cape" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "Y Y",
+    "BRC",
+    "YDY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/eye_of_the_phoenix"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "L": { "item": "minecraft:obsidian" },
+    "D": { "item": "minecraft:diamond" },
+    "H": { "item": "chimera:intermediate/honor_guard" }
+  },
+  "pattern": [
+    "G G",
+    "BLD",
+    "G H"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/guardian_wolfsprint"
+  }
+}

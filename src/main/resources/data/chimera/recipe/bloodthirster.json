@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "I": { "item": "chimera:basic/iron_sword" },
+    "A": { "item": "chimera:basic/anti_magic_cloak" }
+  },
+  "pattern": [
+    "   ",
+    "IGA",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/bloodthirster"
+  }
+}

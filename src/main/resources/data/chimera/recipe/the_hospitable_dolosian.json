@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": { "item": "minecraft:string" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "XXX",
+    "GTG",
+    "XXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/the_hospitable_dolosian"
+  }
+}

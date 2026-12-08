@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "U": { "item": "minecraft:netherrack" },
+    "Y": { "item": "minecraft:sculk_shrieker" },
+    "S": { "item": "minecraft:soul_sand" },
+    "D": { "item": "minecraft:dragon_egg" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "X": { "item": "minecraft:nether_star" },
+    "N": { "item": "minecraft:dirt" },
+    "H": { "item": "minecraft:netherite_block" },
+    "R": { "item": "minecraft:stone" }
+  },
+  "pattern": [
+    "UYS",
+    "DTX",
+    "NHR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/pyric_corpus"
+  }
+}

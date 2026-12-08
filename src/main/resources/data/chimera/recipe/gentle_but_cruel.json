@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:bow" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Z": { "item": "minecraft:purple_dye" }
+  },
+  "pattern": [
+    "   ",
+    "BTB",
+    "ZZZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/gentle_but_cruel"
+  }
+}

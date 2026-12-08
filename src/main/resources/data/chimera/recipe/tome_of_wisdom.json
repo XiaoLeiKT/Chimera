@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:book" },
+    "E": { "item": "minecraft:emerald" },
+    "G": { "item": "chimera:intermediate/grand_staff" },
+    "S": { "item": "chimera:intermediate/sage_codex" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "BEB",
+    "G S",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/tome_of_wisdom"
+  }
+}

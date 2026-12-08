@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:purple_dye" },
+    "L": { "item": "minecraft:candle" },
+    "J": { "item": "minecraft:lead" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "ZZZ",
+    "JTJ",
+    "LLL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/who_is_afraid_of_constance"
+  }
+}

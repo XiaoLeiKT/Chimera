@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:gold_ingot" },
+    "G": { "item": "chimera:intermediate/grand_staff" },
+    "J": { "item": "minecraft:golden_sword" },
+    "B": { "item": "chimera:intermediate/berserker_fury" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " I ",
+    "GJB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/golden_blade"
+  }
+}

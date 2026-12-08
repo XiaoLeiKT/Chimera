@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "chimera:basic/iron_sword" },
+    "G": { "item": "minecraft:gold_ingot" }
+  },
+  "pattern": [
+    "SGS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/storm_sword"
+  }
+}

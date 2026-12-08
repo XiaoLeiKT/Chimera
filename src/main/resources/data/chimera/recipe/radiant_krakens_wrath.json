@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Y": { "item": "minecraft:glowstone" },
+    "K": { "item": "chimera:intermediate/krakens_wrath" }
+  },
+  "pattern": [
+    "GYG",
+    "YKY",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/radiant_krakens_wrath"
+  }
+}

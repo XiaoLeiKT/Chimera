@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": { "item": "minecraft:oak_sapling" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "W": { "item": "minecraft:oak_planks" }
+  },
+  "pattern": [
+    "   ",
+    "STW",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/somatotypical_helix"
+  }
+}

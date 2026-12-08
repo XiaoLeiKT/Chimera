@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:bow" },
+    "I": { "item": "minecraft:iron_sword" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "B B",
+    "ITI",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/minds_eye_true"
+  }
+}

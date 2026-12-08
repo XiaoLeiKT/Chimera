@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": { "item": "minecraft:white_wool" },
+    "S": { "item": "minecraft:water_bucket" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Z": { "item": "minecraft:purple_dye" },
+    "L": { "item": "minecraft:light_blue_dye" },
+    "H": { "item": "minecraft:red_dye" }
+  },
+  "pattern": [
+    "MMM",
+    "STS",
+    "ZLH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/with_me_this_night"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:purple_dye" },
+    "D": { "item": "minecraft:dragon_egg" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "C": { "item": "minecraft:diamond_hoe" },
+    "R": { "item": "minecraft:allium" }
+  },
+  "pattern": [
+    "ZZZ",
+    "DTC",
+    "RRR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/desolation_across_palms"
+  }
+}

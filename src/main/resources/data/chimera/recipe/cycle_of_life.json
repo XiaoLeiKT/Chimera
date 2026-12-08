@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:oxeye_daisy" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "BGB",
+    "GTG",
+    "BGB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/cycle_of_life"
+  }
+}

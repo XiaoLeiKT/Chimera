@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:black_dye" },
+    "G": { "item": "chimera:intermediate/guardian_armor" },
+    "I": { "item": "minecraft:iron_chestplate" },
+    "S": { "item": "chimera:intermediate/swift_armor" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " B ",
+    "GIS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/frost_impact"
+  }
+}

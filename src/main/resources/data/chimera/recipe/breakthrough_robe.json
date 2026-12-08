@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:string" },
+    "Y": { "item": "chimera:intermediate/cloudspirit_wood" },
+    "P": { "item": "minecraft:leather_chestplate" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " Z ",
+    "YPY",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/breakthrough_robe"
+  }
+}

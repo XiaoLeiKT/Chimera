@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": { "item": "chimera:basic/lightfoot_shoes" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "chimera:basic/cloth_jerkin" }
+  },
+  "pattern": [
+    "LDC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:intermediate/boots_of_fortitude"
+  }
+}

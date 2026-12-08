@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": { "item": "minecraft:red_dye" },
+    "Z": { "item": "minecraft:paper" },
+    "Y": { "item": "minecraft:yellow_dye" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "M": { "item": "minecraft:stick" }
+  },
+  "pattern": [
+    "H Z",
+    "YTM",
+    "H Z"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/fortune_follows_where_virtue_spreads"
+  }
+}

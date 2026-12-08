@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:blaze_rod" },
+    "J": { "item": "minecraft:iron_sword" },
+    "L": { "item": "minecraft:blaze_powder" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "Y": { "item": "minecraft:lava_bucket" },
+    "Z": { "item": "minecraft:anvil" }
+  },
+  "pattern": [
+    "BJB",
+    "LTL",
+    "YZY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/karma_due"
+  }
+}

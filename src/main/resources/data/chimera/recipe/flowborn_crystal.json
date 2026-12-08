@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:lapis_lazuli" },
+    "G": { "item": "minecraft:glass" },
+    "W": { "item": "minecraft:potion", "nbt": "{Potion:\"minecraft:water\"}" }
+  },
+  "pattern": [
+    "BGB",
+    "GWG",
+    "BGB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/flowborn_crystal"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:iron_ingot" },
+    "P": { "item": "minecraft:leather_helmet" },
+    "B": { "item": "minecraft:bow" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "X": { "item": "minecraft:leather_boots" }
+  },
+  "pattern": [
+    "DP ",
+    "DTB",
+    "DX "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/five_peas_in_a_pod"
+  }
+}

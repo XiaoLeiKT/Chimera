@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "Z": { "item": "minecraft:diamond_block" },
+    "K": { "item": "minecraft:iron_block" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "H": { "item": "minecraft:redstone_block" }
+  },
+  "pattern": [
+    "GZG",
+    "KTK",
+    "KHK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/of_fire_and_far_faring"
+  }
+}

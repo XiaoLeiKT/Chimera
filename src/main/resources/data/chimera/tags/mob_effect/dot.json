@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "chimera:shock",
+    "chimera:burn",
+    "chimera:bleed",
+    "chimera:wind_shear",
+    "chimera:arcana"
+  ]
+}

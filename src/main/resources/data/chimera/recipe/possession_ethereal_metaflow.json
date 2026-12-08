@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Z": { "item": "minecraft:paper" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "S": { "item": "minecraft:soul_sand" }
+  },
+  "pattern": [
+    "ZZZ",
+    "ZTS",
+    "ZZZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/possession_ethereal_metaflow"
+  }
+}

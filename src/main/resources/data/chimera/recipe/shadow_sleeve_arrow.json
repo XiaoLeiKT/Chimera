@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "chimera:intermediate/cloud_piercer" },
+    "A": { "item": "chimera:intermediate/agate_heart_mirror" },
+    "J": { "item": "minecraft:arrow" }
+  },
+  "pattern": [
+    "J J",
+    "C A",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/shadow_sleeve_arrow"
+  }
+}

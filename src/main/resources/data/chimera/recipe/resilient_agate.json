@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": { "item": "minecraft:redstone" },
+    "G": { "item": "minecraft:glass" },
+    "A": { "item": "minecraft:apple" }
+  },
+  "pattern": [
+    "RGR",
+    "GAG",
+    "RGR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/resilient_agate"
+  }
+}

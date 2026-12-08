@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_chestplate" },
+    "N": { "item": "chimera:intermediate/nettle_gauntlet" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " I ",
+    "NGB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/cuirass_of_savagery"
+  }
+}

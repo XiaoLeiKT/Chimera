@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": { "item": "minecraft:blaze_powder" },
+    "G": { "item": "chimera:intermediate/guardian_armor" },
+    "I": { "item": "minecraft:iron_chestplate" },
+    "B": { "item": "chimera:intermediate/belt_of_strength" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "FFF",
+    "GIB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/red_lotus_cape"
+  }
+}

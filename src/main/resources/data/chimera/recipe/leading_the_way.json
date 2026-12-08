@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "minecraft:leather_boots" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "G": { "item": "minecraft:bow" }
+  },
+  "pattern": [
+    "   ",
+    "BTG",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/leading_the_way"
+  }
+}

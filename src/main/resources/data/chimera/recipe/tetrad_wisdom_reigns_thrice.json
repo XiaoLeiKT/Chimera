@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "T": { "item": "chimera:basic/talent_core" },
+    "B": { "item": "minecraft:bow" },
+    "D": { "item": "minecraft:lime_dye" }
+  },
+  "pattern": [
+    "   ",
+    "GTB",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/tetrad_wisdom_reigns_thrice"
+  }
+}

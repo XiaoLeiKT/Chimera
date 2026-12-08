@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "H": { "item": "chimera:intermediate/heaven_and_earth_stone" },
+    "I": { "item": "minecraft:ice" },
+    "F": { "item": "chimera:intermediate/frosthold_targe" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "G G",
+    "HIF",
+    "GDG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/glacial_buckler"
+  }
+}

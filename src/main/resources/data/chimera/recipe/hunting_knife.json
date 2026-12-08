@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:iron_sword" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "  I",
+    " S ",
+    "D  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/hunting_knife"
+  }
+}

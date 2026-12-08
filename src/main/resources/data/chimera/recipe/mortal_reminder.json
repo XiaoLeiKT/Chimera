@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": { "item": "chimera:intermediate/bloodsoul" },
+    "S": { "item": "chimera:intermediate/swiftstrike_spear" },
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "minecraft:emerald" },
+    "I": { "item": "minecraft:iron_sword" }
+  },
+  "pattern": [
+    " I ",
+    "BGS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/mortal_reminder"
+  }
+}

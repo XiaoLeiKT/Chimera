@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": { "item": "minecraft:leather" },
+    "X": { "item": "minecraft:iron_sword" }
+  },
+  "pattern": [
+    "#X#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/iron_sword"
+  }
+}

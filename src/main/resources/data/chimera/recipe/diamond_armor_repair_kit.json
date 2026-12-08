@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:diamond" },
+    "P": { "item": "minecraft:leather" }
+  },
+  "pattern": [
+    "IPI",
+    "PIP",
+    "IPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:items/diamond_armor_repair_kit"
+  }
+}

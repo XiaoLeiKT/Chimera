@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:glass" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    "G  ",
+    " G ",
+    "  I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/dagger"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": { "item": "minecraft:emerald" },
+    "S": { "item": "chimera:intermediate/stone_of_sorcery" },
+    "A": { "item": "chimera:intermediate/sage_codex" },
+    "J": { "item": "minecraft:gold_ingot" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " G ",
+    "SJA",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/nightmares_fang"
+  }
+}

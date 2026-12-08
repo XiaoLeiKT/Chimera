@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": { "item": "chimera:basic/talent_core" },
+    "Z": { "item": "minecraft:rabbit_foot" },
+    "U": { "item": "minecraft:bamboo" },
+    "P": { "item": "minecraft:magenta_dye" }
+  },
+  "pattern": [
+    "  P",
+    " TU",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/mistdance_manifest"
+  }
+}

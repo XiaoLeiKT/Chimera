@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:ice" },
+    "G": { "item": "chimera:intermediate/grand_staff" },
+    "B": { "item": "minecraft:blue_ice" },
+    "S": { "item": "chimera:intermediate/swift_armor" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    " I ",
+    "GBS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/frost_staff"
+  }
+}

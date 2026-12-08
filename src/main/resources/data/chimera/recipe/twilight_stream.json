@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": { "item": "minecraft:potion" },
+    "Y": { "item": "chimera:intermediate/cloudspirit_wood" },
+    "S": { "item": "chimera:intermediate/sage_codex" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    " W ",
+    "YDS",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/twilight_stream"
+  }
+}

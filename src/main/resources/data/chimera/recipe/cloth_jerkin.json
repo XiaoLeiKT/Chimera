@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": { "item": "minecraft:leather_chestplate" },
+    "L": { "item": "minecraft:leather" },
+    "W": { "item": "minecraft:white_dye" }
+  },
+  "pattern": [
+    "LPL",
+    "W W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:basic/cloth_jerkin"
+  }
+}

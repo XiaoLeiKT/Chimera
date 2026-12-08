@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": { "item": "minecraft:feather" },
+    "Z": { "item": "minecraft:paper" },
+    "T": { "item": "chimera:basic/talent_core" }
+  },
+  "pattern": [
+    "YYY",
+    "ZTZ",
+    "Y Y"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimera:advanced/behold_wherever_light_unfolds"
+  }
+}
