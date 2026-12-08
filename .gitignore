@@ -47,3 +47,5 @@ logs/
 *.hprof
 .DS_Store
 Thumbs.db
+### Chimera backups ###
+textures_backup_*/
