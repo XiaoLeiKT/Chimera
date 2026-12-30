@@ -1025,6 +1025,7 @@
   "stats.chimera.attack_speed": "攻击速度",
   "stats.chimera.crit_damage": "暴击伤害",
   "stats.chimera.crit_chance": "暴击率",
+  "stats.chimera.lifesteal": "吸血",
   "stats.chimera.knockback_resistance": "击退抗性",
   "stats.chimera.luck": "幸运值",
   "key.categories.chimera": "缝合怪",

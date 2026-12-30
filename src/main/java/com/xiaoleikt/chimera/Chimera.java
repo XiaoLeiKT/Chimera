@@ -781,12 +781,8 @@ public class Chimera {
         }
     }
 
-    private void onLivingDamagePost(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
-        if (isSkillDamage()) return;   // 跳过技能伤害触发的攻击监听，避免递归
-        var source = event.getSource();
-        if (!(source.getEntity() instanceof net.minecraft.world.entity.player.Player player)) return;
-        if (source.getEntity() == event.getEntity()) return;
-
+    /** 计算玩家的总吸血百分比（供吸血逻辑与属性面板共用） */
+    public static float getLifesteal(net.minecraft.world.entity.player.Player player) {
         int scytheCount = countCharmItems(player, Moditems.Vampiric_Scythe.get());
         int pageCount = countCharmItems(player, Moditems.Mystic_Page.get());
         int bloodsoulCount = countCharmItems(player, Moditems.Bloodsoul.get());
@@ -817,6 +813,17 @@ public class Chimera {
             float perItem = lowHp ? 0.60f : 0.30f;
             lifestealPercent += radiantHandOfJusticeCount * perItem;
         }
+
+        return lifestealPercent;
+    }
+
+    private void onLivingDamagePost(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
+        if (isSkillDamage()) return;   // 跳过技能伤害触发的攻击监听，避免递归
+        var source = event.getSource();
+        if (!(source.getEntity() instanceof net.minecraft.world.entity.player.Player player)) return;
+        if (source.getEntity() == event.getEntity()) return;
+
+        float lifestealPercent = getLifesteal(player);
 
         if (lifestealPercent <= 0) return;
 

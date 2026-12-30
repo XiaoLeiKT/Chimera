@@ -1026,6 +1026,7 @@
   "stats.chimera.attack_speed": "Attack Speed",
   "stats.chimera.crit_damage": "Crit Damage",
   "stats.chimera.crit_chance": "Crit Chance",
+  "stats.chimera.lifesteal": "Lifesteal",
   "stats.chimera.knockback_resistance": "Knockback Resistance",
   "stats.chimera.luck": "Luck",
   "key.categories.chimera": "Chimera",

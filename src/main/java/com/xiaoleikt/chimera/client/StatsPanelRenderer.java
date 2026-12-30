@@ -66,7 +66,7 @@ public class StatsPanelRenderer {
         int panelX = guiLeft - PANEL_WIDTH - 4;
         int panelY = guiTop;
 
-        int lines = 10;
+        int lines = 11;
         // 标题 1 行 + 10 行数值，底部留白
         int panelHeight = (lines + 1) * LINE_HEIGHT + 12;
 
@@ -110,6 +110,7 @@ public class StatsPanelRenderer {
 
         float critChance = Chimera.getCritChance(player);
         float critDamage = Chimera.getCritDamageMultiplier(player, critChance);
+        float lifesteal = Chimera.getLifesteal(player);
 
         drawLine(graphics, mc, textX, textY, "stats.chimera.health",
                 String.format("%.1f / %.1f", health, maxHealth));
@@ -135,12 +136,16 @@ public class StatsPanelRenderer {
                 String.format("%.2f", attackSpeed));
         textY += LINE_HEIGHT;
 
+        drawLine(graphics, mc, textX, textY, "stats.chimera.crit_chance",
+                String.format("%.1f%%", critChance * 100.0f));
+        textY += LINE_HEIGHT;
+
         drawLine(graphics, mc, textX, textY, "stats.chimera.crit_damage",
                 String.format("%.0f%%", critDamage * 100.0f));
         textY += LINE_HEIGHT;
 
-        drawLine(graphics, mc, textX, textY, "stats.chimera.crit_chance",
-                String.format("%.1f%%", critChance * 100.0f));
+        drawLine(graphics, mc, textX, textY, "stats.chimera.lifesteal",
+                String.format("%.1f%%", lifesteal * 100.0f));
         textY += LINE_HEIGHT;
 
         drawLine(graphics, mc, textX, textY, "stats.chimera.knockback_resistance",
